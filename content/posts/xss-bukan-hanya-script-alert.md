@@ -1,7 +1,7 @@
 ---
 title: "XSS Bukan Sekadar script alert 1 script: Ini yang Sebenarnya Membuat Payload Berjalan"
 date: 2026-06-25
-author: "RavxyTech"
+author: "Dsynesia"
 tags: ["xss", "web-security", "bug-bounty", "waf-bypass", "pentesting", "csp", "dom"]
 categories: ["Research", "Web Security"]
 description: "Pembahasan mendalam tentang anatomi XSS, dari memahami tag, event, dan atribut, sampai teknik bypass WAF, CSP, DOMPurify, dan postMessage XSS yang masih relevan di 2026."

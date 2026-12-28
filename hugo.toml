@@ -1,12 +1,12 @@
 baseURL = "https://www.dsynesia.com/"
 locale = "id"
-title = "Ravxy1337 Tech"
+title = "Dsynesia"
 theme = "PaperMod"
 paginate = 10
 buildFuture = true
 
 [params]
-  author = "Ravxy1337"
+  author = "Dsynesia"
   description = "Blog Edukasi Seputar Cybersecurity & Teknologi"
   ShowReadingTime = true
   ShowPostNavLinks = true
@@ -23,7 +23,7 @@ buildFuture = true
   mainSections = ["posts"]
 
   [params.homeInfoParams]
-    Title = "Ravxy1337 Tech"
+    Title = "Dsynesia"
     Content = "Blog edukasi seputar **Cybersecurity**, **Linux**, **Networking**, dan teknologi terkini. Tempat berbagi ilmu dan tutorial dari dunia IT Security."
 
   [[params.socialIcons]]
@@ -40,7 +40,7 @@ buildFuture = true
     hiddenInList = true
 
   [params.label]
-    text = "Ravxy1337 Tech"
+    text = "Dsynesia"
 
   [params.assets]
     disableFingerprinting = false

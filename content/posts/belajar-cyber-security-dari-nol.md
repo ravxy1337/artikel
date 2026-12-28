@@ -1,7 +1,7 @@
 ---
 title: "Mau Belajar Cyber Security Tapi Bingung Mulai Dari Mana? Baca Ini Dulu"
 date: 2026-09-12
-author: "RavxyTech"
+author: "Dsynesia"
 tags: ["cyber-security", "roadmap", "red-team", "blue-team", "pemula", "belajar", "pentesting", "soc", "sertifikasi", "career"]
 categories: ["Edukasi", "Cybersecurity"]
 description: "Panduan lengkap buat kamu yang mau belajar cyber security tapi masih bingung harus mulai dari mana, mau ambil jalur red team atau blue team, dan harus pakai sumber belajar apa. Semua dibahas dari nol sampai level lanjutan."

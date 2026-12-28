@@ -1,7 +1,7 @@
 ---
 title: "Belajar Command Line untuk Pemula: Dari Nol Sampai Bisa"
 date: 2026-09-29
-author: "RavxyTech"
+author: "Dsynesia"
 tags: ["command line", "linux", "terminal", "pemula", "cyber security", "dasar komputer"]
 categories: ["Edukasi", "Linux"]
 description: "Panduan belajar command line dari nol untuk pemula, cocok buat yang ingin mulai belajar cyber security, programming, atau administrasi sistem. Dibahas dengan bahasa santai dan mudah dipahami."
