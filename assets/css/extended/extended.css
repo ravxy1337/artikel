@@ -26,6 +26,7 @@
   --code-block-text: #e0e0e0;
   --selection-bg: #4a4a50;
   --selection-color: #fff;
+  --ascii-color: #6d8a7a;
 }
 
 /* ── Light Mode ── */
@@ -52,6 +53,7 @@ html[data-theme="light"] {
   --code-block-text: #24292e;
   --selection-bg: #b3d4fc;
   --selection-color: #000;
+  --ascii-color: #526d5e;
 }
 
 /* ── Reset & Base ── */
@@ -109,7 +111,7 @@ body > .header,
   display: flex; flex-direction: column; height: 100%;
 }
 .sidebar-profile { margin-bottom: 2rem; }
-.profile-avatar { margin-bottom: 1rem; }
+.profile-avatar { margin-bottom: 0.75rem; }
 .avatar-placeholder {
   width: 64px; height: 64px; border-radius: 16px;
   background: var(--avatar-bg);
@@ -120,6 +122,18 @@ body > .header,
   letter-spacing: 0.08em;
   padding-left: 0.08em;
   border: 1px solid var(--border-hover);
+}
+.sidebar-ascii {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  font-size: 5px;
+  line-height: 1.08;
+  letter-spacing: 0;
+  white-space: pre;
+  color: var(--ascii-color);
+  margin: 0 0 0.85rem;
+  user-select: none;
+  overflow: hidden;
+  opacity: 0.9;
 }
 .profile-name {
   font-family: 'Inter', sans-serif;
@@ -725,6 +739,7 @@ pre::-webkit-scrollbar-thumb:hover {
 
 @media (min-width: 1101px) and (max-width: 1300px) {
   .sidebar-left { width: 230px; padding: 2rem 1rem; }
+  .sidebar-ascii { font-size: 4.5px; }
   .sidebar-right { width: 240px; padding: 2rem 1rem; }
   .main-content { margin-left: 230px; margin-right: 240px; }
   .top-link { right: 260px; }
