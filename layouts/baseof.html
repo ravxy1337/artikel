@@ -27,16 +27,20 @@
         <aside class="sidebar-left">
             <div class="sidebar-left-inner">
                 <div class="sidebar-profile">
-                    <div class="profile-avatar">
-                        <div class="avatar-placeholder">DSY</div>
-                    </div>
-                    <div class="sidebar-ascii" aria-hidden="true">██████╗ ███████╗██╗   ██╗███╗   ██╗███████╗███████╗██╗ █████╗
+                    <a href="{{ "" | absLangURL }}" class="profile-avatar" aria-label="Dsynesia Home">
+                        <div class="avatar-mark">
+                            <span class="avatar-corner avatar-corner-tl" aria-hidden="true"></span>
+                            <span class="avatar-corner avatar-corner-br" aria-hidden="true"></span>
+                            <span class="avatar-letters">DSY</span>
+                            <span class="avatar-bar" aria-hidden="true"></span>
+                        </div>
+                    </a>
+                    <div class="sidebar-ascii" aria-label="Dsynesia">██████╗ ███████╗██╗   ██╗███╗   ██╗███████╗███████╗██╗ █████╗
 ██╔══██╗██╔════╝╚██╗ ██╔╝████╗  ██║██╔════╝██╔════╝██║██╔══██╗
 ██║  ██║███████╗ ╚████╔╝ ██╔██╗ ██║█████╗  ███████╗██║███████║
 ██║  ██║╚════██║  ╚██╔╝  ██║╚██╗██║██╔══╝  ╚════██║██║██╔══██║
 ██████╔╝███████║   ██║   ██║ ╚████║███████╗███████║██║██║  ██║
 ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝╚═╝  ╚═╝</div>
-                    <h2 class="profile-name">{{ site.Params.author | default site.Title }}</h2>
                     <p class="profile-tagline">{{ site.Params.description }}</p>
                 </div>
 
