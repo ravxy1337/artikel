@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Memahami SQL Injection dan Cara Mencegahnya"
 date: 2026-09-08
 author: "RavxyTech"
@@ -151,4 +151,4 @@ Kebiasaan menulis prepared statement, memvalidasi input, dan menerapkan prinsip 
 >
 > Artikel ini ditulis untuk tujuan edukasi. Seluruh contoh dan penjelasan ditujukan agar pembaca bisa menulis kode yang lebih aman, bukan untuk panduan mengeksploitasi sistem orang lain. Uji keamanan hanya boleh dilakukan pada sistem yang dimiliki sendiri atau yang telah memberikan izin eksplisit.
 >
-> [ravxytech.site](https://ravxytech.site) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.
+> [dsynesia.com](https://www.dsynesia.com/) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.

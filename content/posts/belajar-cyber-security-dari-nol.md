@@ -265,4 +265,4 @@ Jangan bandingin progress sama orang lain. Orang yang keliatan jago di Twitter a
 >
 > Artikel ini ditulis untuk tujuan edukasi. Seluruh referensi, platform, dan sertifikasi yang disebutkan adalah informasi publik yang tersedia secara umum. Belajar dan berlatih cyber security hanya boleh dilakukan secara legal, pada sistem yang dimiliki sendiri atau yang telah memberikan izin eksplisit.
 >
-> [ravxytech.site](https://ravxytech.site) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.
+> [dsynesia.com](https://www.dsynesia.com/) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.

@@ -651,4 +651,4 @@ Semuanya saling terhubung dan membentuk satu rangkaian serangan yang utuh. Paham
 >
 > **Jangan pernah menjalankan teknik ini ke sistem yang bukan milik sendiri atau yang tidak memiliki izin eksplisit untuk diuji.** Mengeksploitasi sistem tanpa izin adalah tindakan ilegal dan bisa dikenai sanksi hukum.
 >
-> [ravxytech.site](https://ravxytech.site) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.
+> [dsynesia.com](https://www.dsynesia.com/) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.

@@ -194,7 +194,7 @@ Upgrade ke proper TTY supaya shell-nya lebih fungsional:
 python3 -c 'import pty; pty.spawn("/bin/bash")'
 ```
 
-Sekarang attacker punya interactive shell di server target. Dari user `www-data`, proses selanjutnya adalah privilege escalation ke root. Tapi itu sudah di luar scope artikel ini (baca artikel [Rooting Server](https://ravxytech.site/posts/root-server-privilege-escalation/) untuk kelanjutannya).
+Sekarang attacker punya interactive shell di server target. Dari user `www-data`, proses selanjutnya adalah privilege escalation ke root. Tapi itu sudah di luar scope artikel ini (baca artikel [Rooting Server](https://www.dsynesia.com/posts/root-server-privilege-escalation/) untuk kelanjutannya).
 
 Diagram alur lengkap dari awal sampai akhir:
 
@@ -495,4 +495,4 @@ Pahami rantainya, dan pertahanan bisa dibangun dengan jauh lebih efektif.
 >
 > **Jangan pernah menjalankan teknik ini ke sistem yang bukan milik sendiri atau yang tidak memiliki izin eksplisit untuk diuji.** Peretasan tanpa izin adalah tindakan ilegal yang bisa dikenai sanksi hukum sesuai UU ITE.
 >
-> [ravxytech.site](https://ravxytech.site) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.
+> [dsynesia.com](https://www.dsynesia.com/) hadir untuk berbagi pengetahuan seputar teknologi dan cyber security secara bertanggung jawab.
