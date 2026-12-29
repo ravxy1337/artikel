@@ -111,71 +111,10 @@ body > .header,
   display: flex; flex-direction: column; height: 100%;
 }
 .sidebar-profile { margin-bottom: 2rem; }
-.profile-avatar {
-  display: inline-block;
-  margin-bottom: 0.9rem;
+.sidebar-brand {
+  display: block;
   text-decoration: none;
-}
-.avatar-mark {
-  position: relative;
-  width: 64px;
-  height: 64px;
-  border-radius: 14px;
-  background: linear-gradient(145deg, #242828 0%, #16181a 100%);
-  border: 1px solid #323938;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 5px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 6px 16px rgba(0, 0, 0, 0.28);
-  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
-}
-.profile-avatar:hover .avatar-mark {
-  border-color: var(--ascii-color);
-  transform: translateY(-2px);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 20px rgba(0, 0, 0, 0.34);
-}
-html[data-theme="light"] .avatar-mark {
-  background: linear-gradient(145deg, #ffffff 0%, #eef1ef 100%);
-  border-color: #d6dcd8;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 12px rgba(0, 0, 0, 0.06);
-}
-.avatar-corner {
-  position: absolute;
-  width: 8px;
-  height: 8px;
-  pointer-events: none;
-}
-.avatar-corner-tl {
-  top: 6px;
-  left: 6px;
-  border-top: 1.5px solid var(--ascii-color);
-  border-left: 1.5px solid var(--ascii-color);
-  border-top-left-radius: 2px;
-}
-.avatar-corner-br {
-  bottom: 6px;
-  right: 6px;
-  border-bottom: 1.5px solid var(--ascii-color);
-  border-right: 1.5px solid var(--ascii-color);
-  border-bottom-right-radius: 2px;
-}
-.avatar-letters {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 1.05rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  padding-left: 0.14em;
-  line-height: 1;
-  color: var(--text-primary);
-}
-.avatar-bar {
-  width: 22px;
-  height: 2px;
-  border-radius: 2px;
-  background: var(--ascii-color);
-  opacity: 0.85;
+  margin-bottom: 0.75rem;
 }
 .sidebar-ascii {
   font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
@@ -184,10 +123,14 @@ html[data-theme="light"] .avatar-mark {
   letter-spacing: 0;
   white-space: pre;
   color: var(--ascii-color);
-  margin: 0 0 0.7rem;
+  margin: 0;
   user-select: none;
   overflow: hidden;
   opacity: 0.92;
+  transition: opacity 0.2s ease;
+}
+.sidebar-brand:hover .sidebar-ascii {
+  opacity: 1;
 }
 .profile-name {
   font-family: 'Inter', sans-serif;
