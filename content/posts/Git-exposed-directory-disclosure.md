@@ -2,8 +2,8 @@
 title: "Git Exposed: Ketika Folder .git Terbuka untuk Umum"
 date: 2026-06-25
 author: "Dsynesia"
-tags: ["git", "web-security", "pentesting", "recon", "disclosure", "red-team"]
-categories: ["Research", "Web Security"]
+tags: ["web-security", "pentesting"]
+categories: ["Web Security"]
 description: "Folder .git yang tidak sengaja terbuka di server bisa mengekspos source code, kredensial database, API key, sampai riwayat seluruh perubahan kode. Artikel ini membahas cara menemukannya dan apa yang bisa didapat dari sana."
 draft: false
 cover:

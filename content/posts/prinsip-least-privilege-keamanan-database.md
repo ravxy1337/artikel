@@ -2,8 +2,8 @@
 title: "Prinsip Least Privilege pada Keamanan Database dan Isolasi Akun Aplikasi"
 date: 2026-12-29T20:20:00+07:00
 author: "Dsynesia"
-tags: ["database-security", "least-privilege", "mysql", "postgresql", "blue-team", "backend", "defense-in-depth"]
-categories: ["Edukasi", "Cybersecurity", "Web Security"]
+tags: ["database", "blue-team"]
+categories: ["Cybersecurity", "Edukasi"]
 description: "Pembahasan teknikal mengenai penerapan prinsip least privilege pada akun database, risiko koneksi menggunakan akun root atau admin, contoh query GRANT dan REVOKE, pemisahan akun baca dan tulis, serta penerapan RBAC di MySQL dan PostgreSQL."
 cover:
   image: "/images/least-privilege-db.jpg"

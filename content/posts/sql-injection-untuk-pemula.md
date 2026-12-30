@@ -2,7 +2,7 @@
 title: "Memahami SQL Injection dan Cara Mencegahnya"
 date: 2026-09-08
 author: "Dsynesia"
-tags: ["sql-injection", "web-security", "pemula", "backend", "database", "php", "keamanan-web"]
+tags: ["sqli", "database", "pemula"]
 categories: ["Web Security", "Edukasi"]
 description: "Penjelasan SQL Injection dari nol untuk pemula, mulai dari konsep dasar, kenapa bisa terjadi, apa dampaknya, sampai cara mencegahnya dengan kode yang benar."
 cover:

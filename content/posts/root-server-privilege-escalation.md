@@ -2,8 +2,8 @@
 title: "Rooting Server: Cara Hacker Naik Level dari User Biasa ke Admin Penuh"
 date: 2026-06-26
 author: "Dsynesia"
-tags: ["privilege-escalation", "root", "linux", "pentesting", "ngrok", "backconnect", "red-team"]
-categories: ["Research", "Cybersecurity"]
+tags: ["linux", "pentesting"]
+categories: ["Linux", "Cybersecurity"]
 description: "Penjelasan lengkap tentang apa itu root di server Linux, kenapa hacker mengincar akses root, bagaimana proses privilege escalation bekerja mulai dari enumerasi gcc, pkexec, python, sampai teknik backconnect menggunakan ngrok."
 draft: false
 cover:

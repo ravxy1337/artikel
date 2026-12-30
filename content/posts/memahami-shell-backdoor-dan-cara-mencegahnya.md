@@ -2,8 +2,8 @@
 title: "Memahami Shell Backdoor di Server Web dan Cara Mencegahnya"
 date: 2026-12-29
 author: "Dsynesia"
-tags: ["webshell", "backdoor", "web-security", "blue-team", "linux", "server-hardening", "php"]
-categories: ["Edukasi", "Web Security", "Cybersecurity"]
+tags: ["web-security", "blue-team", "linux"]
+categories: ["Web Security", "Linux"]
 description: "Pembahasan edukatif mengenai shell backdoor atau webshell di server web, mulai dari jalur masuk, karakteristik penyamaran, cara mendeteksi di server Linux, sampai langkah pencegahan berlapis dengan contoh konfigurasi nyata."
 cover:
   image: "/images/shell-backdoor.jpg"

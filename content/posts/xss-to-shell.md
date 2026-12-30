@@ -2,8 +2,8 @@
 title: "Xss2Shell: Ketika JavaScript di Browser Berujung Akses Server"
 date: 2026-08-22
 author: "Dsynesia"
-tags: ["xss", "rce", "web-security", "pentesting", "session-hijacking", "exploit-chain"]
-categories: ["Research", "Cybersecurity"]
+tags: ["xss", "rce", "pentesting"]
+categories: ["Web Security", "Cybersecurity"]
 description: "Pembahasan lengkap bagaimana kerentanan XSS bisa diekskalasi menjadi akses shell di server, dari session hijacking, admin takeover, sampai upload webshell dan eksekusi command."
 cover:
   image: "/images/xss-to-shell.png"

@@ -2,8 +2,8 @@
 title: "Membongkar Sisi Gelap Keamanan Web Kampus: Dari Google Dork hingga RCE"
 date: 2026-06-30T17:00:00+07:00
 author: "Dsynesia"
-tags: ["web-security", "pentesting", "kampus", "sqli", "lfi", "rce", "cybersecurity", "bug-bounty"]
-categories: ["Research", "Cybersecurity", "Edukasi"]
+tags: ["web-security", "pentesting", "rce"]
+categories: ["Web Security", "Cybersecurity"]
 description: "Analisis komprehensif tentang celah keamanan web kampus, mulai dari target subdomain terlantar, exploit CMS (OJS, SLiMS, Balitbang), kerentanan file manager, hingga eksekusi RCE."
 draft: false
 cover:

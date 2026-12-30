@@ -3,8 +3,8 @@ title: "Membedah Dunia Kelam Serangan SEO Black Hat, Bagaimana Peringkat Website
 date: 2026-07-19
 draft: false
 description: "Kupas tuntas dunia serangan SEO black hat, dari cara kerja, motif di baliknya, jenis teknik yang paling sering dipakai, dampak nyata bagi bisnis, sampai strategi pertahanan menyeluruh untuk menjaga peringkat dan reputasi website kamu tetap aman di mata mesin pencari."
-tags: ["seo", "keamanan website", "digital marketing", "negative seo", "cyber security"]
-categories: ["Edukasi"]
+tags: ["web-security", "blue-team"]
+categories: ["Web Security", "Edukasi"]
 cover:
   image: "/images/seo.png"
   alt: "Mengenal Ancaman SEO Black Hat"
