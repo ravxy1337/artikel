@@ -91,6 +91,7 @@
                 {{- range site.Menus.main }}
                 <a href="{{ .URL | absLangURL }}" class="mobile-nav-link">{{ .Name }}</a>
                 {{- end }}
+                <a href="https://tools.dsynesia.com/" target="_blank" rel="noopener noreferrer" class="mobile-nav-link">Tools Online</a>
             </nav>
         </header>
 
@@ -99,9 +100,21 @@
             {{- block "main" . }}{{ end }}
         </main>
 
-        <!-- Right Sidebar — always visible -->
+        <!-- Right Sidebar -->
         <aside class="sidebar-right">
             <div class="sidebar-right-inner">
+
+                <!-- Tools Online Widget -->
+                <div class="widget">
+                    <h3 class="widget-title">Tools Online</h3>
+                    <a href="https://tools.dsynesia.com/" target="_blank" rel="noopener noreferrer" class="widget-tools-link">
+                        <div class="widget-tools-head">
+                            <span class="widget-tools-name">tools.dsynesia.com</span>
+                            <svg class="widget-tools-arrow" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </div>
+                        <span class="widget-tools-desc">Subnet calculator, hash generator, encode/decode, dan utilitas developer.</span>
+                    </a>
+                </div>
 
                 <!-- Recent Posts Widget (always show) -->
                 <div class="widget">
